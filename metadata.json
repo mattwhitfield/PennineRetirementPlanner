@@ -1,0 +1,6 @@
+{
+  "name": "Pennine Retirement Planner",
+  "description": "UK retirement financial modelling app for couples and individuals with State Pension ages, ISA and pension drawdown strategies, tax calculations, and historical market return simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
